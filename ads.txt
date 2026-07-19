@@ -1,0 +1,4 @@
+# ملف ads.txt الخاص بإعلانات قوقل AdSense
+# بعد قبولك في AdSense، استبدل pub-0000000000000000 برقم الناشر الخاص بك
+# (تلقاه في حسابك: Account > Settings > Account information > Publisher ID)
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
